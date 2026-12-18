@@ -1,0 +1,2 @@
+elif data == "cmd_stats":
+    await query.edit_message_text("📊 إحصائيات...")
