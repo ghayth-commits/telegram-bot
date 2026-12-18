@@ -1,0 +1,7 @@
+def main_keyboard() -> InlineKeyboardMarkup:
+    return InlineKeyboardMarkup([
+        [InlineKeyboardButton("📝 لصق كود", callback_data="cmd_paste")],
+        [InlineKeyboardButton("🚀 نشر الموقع", callback_data="cmd_publish")],
+        # أضف زراً جديداً هنا:
+        [InlineKeyboardButton("📊 إحصائيات", callback_data="cmd_stats")],
+    ])
